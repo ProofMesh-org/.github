@@ -5,9 +5,11 @@
 - **标签**: `repo:ProofMesh`, `repo:proofmesh-web`, `repo:proofmesh-dashboard`, `repo:proofmesh-client`, `repo:proofmesh-daemon`, `repo:pm-verify`, `repo:ProofMesh-Adapter-Goldbach`, `repo:ProofMesh-Bench`, `mod:host-control-plane`, `mod:schema-pg16`, `mod:mcp-lease`, `mod:workbench-v4`, `mod:frontend-ui`, `mod:ci-release`
 - **作者**: @Crescent12138
 - **创建时间**: 2026-12-29T15:39:48Z
-- **最后更新**: 2026-12-29T15:39:48Z
+- **最后更新**: 2026-12-29T15:40:46Z
 
 ---
+
+> 📌 **路线图双帖导览**：本帖为 **主站生态演进总纲**；验证器内核、PMEV 二阶段试点、M7 切流与 StrongBSD 模块攻坚详见配套专项帖 **[#3 [Roadmap] 2027 Q1 验证执行面专项路线图：Verifier 加固、PMEV 试点切流（M7）与 StrongBSD 攻坚](https://github.com/orgs/ProofMesh-org/discussions/3)**。
 
 ### 规划周期 / 里程碑名称
 
