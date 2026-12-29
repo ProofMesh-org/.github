@@ -8,7 +8,8 @@
 
 ## 🗺️ 开发规划（Roadmap）
 
-- *(暂无独立 Roadmap 帖，详见下方全局索引帖正文)*
+- **[#3 [Roadmap] 2027 Q1 验证执行面专项路线图：Verifier 加固、PMEV 试点切流（M7）与 StrongBSD 攻坚](https://github.com/orgs/ProofMesh-org/discussions/3)** ([本地归档](./roadmap/ROADMAP-0003.md)) — `repo:ProofMesh`, `repo:ProofMesh-Verifier`, `repo:ProofMesh-Edge-Verifier`, `repo:proofmesh-orchestrator`, `mod:host-control-plane`, `mod:verifier-worker`, `mod:ci-release`
+- **[#2 [Roadmap] 2027 Q1 主站生态演进总纲（Baseline v4.6.1）：控制面、大树工作台、725 研究台与跨仓治理](https://github.com/orgs/ProofMesh-org/discussions/2)** ([本地归档](./roadmap/ROADMAP-0002.md)) — `repo:ProofMesh`, `repo:proofmesh-web`, `repo:proofmesh-dashboard`, `repo:proofmesh-client`, `repo:proofmesh-daemon`, `repo:pm-verify`, `repo:ProofMesh-Adapter-Goldbach`, `repo:ProofMesh-Bench`, `mod:host-control-plane`, `mod:schema-pg16`, `mod:mcp-lease`, `mod:workbench-v4`, `mod:frontend-ui`, `mod:ci-release`
 
 ## ⚖️ 现行有效架构决策（Active Decisions）
 
