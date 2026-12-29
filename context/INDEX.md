@@ -1,0 +1,92 @@
+# ProofMesh 全局讨论区上下文自动快照（AI & 开发者速查）
+
+> 本文件由 `.github/workflows/sync-context.yml` 自动从 [ProofMesh 组织级 Discussions](https://github.com/orgs/ProofMesh-org/discussions) 同步生成，请勿手工直接修改。
+
+## 📌 全局置顶帖（Pinned Discussions）
+
+- *(当前暂无全局置顶帖，或索引帖待置顶)*
+
+## 🗺️ 开发规划（Roadmap）
+
+- *(暂无独立 Roadmap 帖，详见下方全局索引帖正文)*
+
+## ⚖️ 现行有效架构决策（Active Decisions）
+
+- *(暂无独立 Decisions 归档帖，既有架构边界详见全局索引帖正文)*
+
+## 💡 进行中的设计提案（Active Proposals）
+
+- *(当前无讨论中的提案)*
+
+## 🔗 跨仓协调（Cross-Repo Coordination）
+
+- *(当前无活跃跨仓协调帖)*
+
+---
+
+## 📖 主索引帖全文镜像（#1 📌 ProofMesh 全局上下文索引：开发规划、有效架构决策与活跃提案）
+
+> 原帖地址：https://github.com/ProofMesh-org/.github/discussions/1 （最后更新：`2026-12-29T06:43:14Z`）
+
+> **本帖为 ProofMesh 组织级全局上下文索引（持续更新）**，旨在帮助人类开发者与 AI 编程助手快速掌握当前开发规划、现行刚性架构决策以及进行中的重大跨仓事项。
+> - 🤖 **本地 / AI 镜像文件**：本帖与 `Decisions`、`Roadmap` 分类内容会自动同步至 [`ProofMesh-org/.github/context/INDEX.md`](https://github.com/ProofMesh-org/.github/blob/main/context/INDEX.md)。
+
+---
+
+## 一、当前开发规划与优先级主线（Roadmap）
+
+> 详细周期规划发布于 **[Roadmap（开发规划）](https://github.com/orgs/ProofMesh-org/discussions/categories/roadmap)** 分类；具体实施任务拆解在各业务仓库 Issue 中跟踪。
+
+| 优先级 / 领域 | 核心方向 | 涉及仓库与模块 | 当前重点事项参考 |
+| :--- | :--- | :--- | :--- |
+| **P0 · 验证健全性与安全边界** | 确保 Lean 4 合并审计、增量 `.olean` 缓存、cgroup 资源隔离与回执签名零绕过 | `ProofMesh` · `ProofMesh-Verifier` · `ProofMesh-Edge-Verifier` (`mod:verifier-worker`) | 传递依赖闭包校验与并发缓存淘汰加固（`ProofMesh#1373`）、多档位验证池共享容量统计对齐（`ProofMesh#1383`） |
+| **P1 · 研究台接入与外部验证独立** | 稳定 `/api/v4/projects` 与 `Lab Runner Contract v1`，推进学科研究台与主控面彻底解耦 | `ProofMesh` · `ProofMesh-Verifier` · `ProofMesh-Bench-*` · `ProofMesh-Adapter-Goldbach` (`mod:workbench-v4`) | 正式证明受理后提前归还个人租约名额（`ProofMesh#1353`）、冻结命题反证核验与重规划闭环（`ProofMesh#1289`） |
+| **P1 · 前端工作台与大规模证明树体验** | 超大节点（8,000+ 节点）证明树服务端分页/按需展开、管理员动态租约配额 | `ProofMesh` · `proofmesh-web` · `proofmesh-dashboard` (`mod:frontend-ui`, `mod:mcp-lease`) | 证明树服务端分页（`ProofMesh#1351`）、动态活跃租约上限公式配置（`ProofMesh#1352`） |
+| **P2 · 跨仓契约锁定与冷热治理** | 自动对齐跨仓版本 pin、清理过渡期残留配置、建立验证作业冷热数据保留策略 | `ProofMesh` · `proofmesh-client` · `ProofMesh-Verifier` · `pm-verify` (`mod:ci-release`, `mod:schema-pg16`) | Engine/Client/Verifier 发布候选自动对齐（`ProofMesh#1161`）、验证作业冷热保留边界（`ProofMesh#1229`）、过渡期配置别名退役（`ProofMesh#1194`） |
+
+---
+
+## 二、现行有效架构决策基线（Active Architectural Decisions）
+
+> 新增或修订跨仓架构决策请在 **[Decisions（决策记录）](https://github.com/orgs/ProofMesh-org/discussions/categories/decisions)** 分类归档；被替代的旧决策标记 `status:已废弃` 并指向新决策。以下为截至目前全组织必须遵守的刚性架构基线（源自 `ProofMesh/docs/SYSTEM_ARCHITECTURE.md`）：
+
+1. **纯 Rust 唯一控制面（`pm-host`）**
+   - Python 控制面（原 `server.py` / `service.py`）已随 `ProofMesh#387` 彻底退役；全系统仅保留 `rust/crates/pm-host` 单一入站控制面与写入路径，未启用路由直接返回明确 404 错误码，不保留隐式兼容转发上游。
+2. **Rust 物理四层单向依赖门禁**
+   - 严格遵循 `pm-domain ← pm-data ← pm-service ← pm-router`（由 `pm-host` 唯一装配，`pm-bench` 保持纯 HTTP 黑盒隔离）；任何新增 crate 必须登记至 `check-rust-layers` 并通过 `--self-test`，严禁反向依赖或跨层直连驱动。
+3. **单一 PostgreSQL 16 Schema 真相源与迁移规程**
+   - 全系统 DDL 与有序迁移唯一归属 `ProofMesh` 仓 `proofmesh/schema/sql/manifest.json` + `pm-schema-bundle`，编译期内嵌并由 `pm-host --migrate` 单事务执行；全 Workspace 仅允许 `sqlx = "0.8"`，严禁引入第二套 DB 驱动或平行连接池。
+   - **删列/改列铁律**：先改 Rust 读路径 → 通过 `ci-rust.yml` PG16 契约测试 → 再追加新迁移删列；严禁篡改已发布历史迁移。
+4. **控制面与验证执行面物理分离**
+   - 内置验证队列与旧表已整体退役（迁移 `0026`），统一经 `external_verification_jobs` 派发至独立仓 **`ProofMesh-Verifier`**（`pm-verifier-server` + `pm-worker`）及 **`ProofMesh-Edge-Verifier`**（`pm-aegis`）；验证服务不直连 PM 数据库。
+5. **学科研究台解耦边界**
+   - 学科领域逻辑与专属存储驻留独立研究台仓库（`ProofMesh-Adapter-Goldbach`、`ProofMesh-Bench-*` 等），仅通过 `/api/v4/projects` 与 `Lab Runner Contract v1` 与主控面交互，不进入 `pm-host` 热路径。
+6. **前端纯静态与客户端薄代理边界**
+   - `proofmesh-web` / `proofmesh-dashboard` 构建为纯静态产物（无 BFF/SSR，不持有会话真相）；`proofmesh-client` 仅负责 CLI、MCP stdio 代理与容器编排，不自行实现业务状态机或绕过 `/mcp`。
+7. **分支与发布门禁**
+   - 日常开发与 PR 统一指向 `dev` 分支，`main` 仅接收里程碑验收合并；参与者基础镜像唯一发布通道为 `participant-v3.yml`（旧 `:participant-v1` 别名已按 `DEC-29` 退役）。
+
+---
+
+## 三、进行中的重大提案与跨仓协调（Active Proposals & Coordinations）
+
+> 按标签实时检索：
+> - 🟡 **[所有讨论中的提案 (`status:讨论中`)](https://github.com/orgs/ProofMesh-org/discussions?discussions_q=label%3A%22status%3A%E8%AE%A8%E8%AE%BA%E4%B8%AD%22)**
+> - 🟢 **[已采纳提案与决策 (`status:已采纳`)](https://github.com/orgs/ProofMesh-org/discussions?discussions_q=label%3A%22status%3A%E5%B7%B2%E9%87%87%E7%BA%B3%22)**
+> - 🔗 **[跨仓协调事项 (`Coordination`)](https://github.com/orgs/ProofMesh-org/discussions/categories/coordination)**
+
+*(新发起的重大 Proposal 与跨仓 Coordination 定立后将持续汇总于此列表)*
+
+---
+
+## 四、协作闭环与 AI 快速读取指引
+
+1. **发起提案**：在 `Proposals` 分类使用表单创建（默认附带 `status:讨论中` 标签），维护者补充 `repo:*` 与 `mod:*` 标签。
+2. **收敛定稿**：达成共识后，由发起人或维护者编辑原帖顶部 **「📌 最终结论」**，更新状态标签（`status:已采纳` / `status:已否决` / `status:已搁置`），涉及架构与跨仓契约时在 `Decisions` 建立正式记录。
+3. **拆解落地**：在结论评论右上角点 `... → Reference in new issue` 选择目标代码仓库拆解开发 Issue，保持 Discussion ↔ Issue ↔ PR 双向互链。
+4. **AI Agent 获取上下文**：
+   - 直接读取自动同步文件：`ProofMesh-org/.github` 仓库下的 [`context/INDEX.md`](https://github.com/ProofMesh-org/.github/blob/main/context/INDEX.md) 与 `context/decisions/`；
+   - 或使用 `gh` CLI 拉取本帖最新正文：
+     ```bash
+     gh api graphql -f query='{ repository(owner:"ProofMesh-org", name:".github") { discussion(number:1) { title updatedAt body } } }'
+     ```
