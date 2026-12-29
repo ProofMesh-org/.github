@@ -4,7 +4,7 @@
 
 ## 📌 全局置顶帖（Pinned Discussions）
 
-- *(当前暂无全局置顶帖，或索引帖待置顶)*
+- **[#1 📌 ProofMesh 全局上下文索引：开发规划、有效架构决策与活跃提案](https://github.com/ProofMesh-org/.github/discussions/1)** — 分类: `Announcements` · 更新于 `2026-12-29T06:43:14Z`
 
 ## 🗺️ 开发规划（Roadmap）
 
