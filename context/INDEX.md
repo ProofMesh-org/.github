@@ -4,12 +4,12 @@
 
 ## 📌 全局置顶帖（Pinned Discussions）
 
-- **[#1 📌 ProofMesh 全局上下文索引：开发规划、有效架构决策与活跃提案](https://github.com/orgs/ProofMesh-org/discussions/1)** — 分类: `Announcements` · 更新于 `2026-12-29T15:41:44Z`
+- **[#1 📌 ProofMesh 全局上下文索引：开发规划、有效架构决策与活跃提案](https://github.com/orgs/ProofMesh-org/discussions/1)** — 分类: `Announcements` · 更新于 `2026-12-29T17:23:15Z`
 
 ## 🗺️ 开发规划（Roadmap）
 
-- **[#3 [Roadmap] 2027 Q1 验证执行面专项路线图：Verifier 加固、PMEV 试点切流（M7）与 StrongBSD 攻坚](https://github.com/orgs/ProofMesh-org/discussions/3)** ([本地归档](./roadmap/ROADMAP-0003.md)) — `repo:ProofMesh`, `repo:ProofMesh-Verifier`, `repo:ProofMesh-Edge-Verifier`, `repo:proofmesh-orchestrator`, `mod:host-control-plane`, `mod:verifier-worker`, `mod:ci-release`
-- **[#2 [Roadmap] 2027 Q1 主站生态演进总纲（Baseline v4.6.1）：控制面、大树工作台、725 研究台与跨仓治理](https://github.com/orgs/ProofMesh-org/discussions/2)** ([本地归档](./roadmap/ROADMAP-0002.md)) — `repo:ProofMesh`, `repo:proofmesh-web`, `repo:proofmesh-dashboard`, `repo:proofmesh-client`, `repo:proofmesh-daemon`, `repo:pm-verify`, `repo:ProofMesh-Adapter-Goldbach`, `repo:ProofMesh-Bench`, `mod:host-control-plane`, `mod:schema-pg16`, `mod:mcp-lease`, `mod:workbench-v4`, `mod:frontend-ui`, `mod:ci-release`
+- **[#3 [Roadmap] 2027 Q1 验证执行面专项路线图（Baseline v4.7.0）：Verifier 加固、PMEV 试点切流（M7）与 StrongBSD 攻坚](https://github.com/orgs/ProofMesh-org/discussions/3)** ([本地归档](./roadmap/ROADMAP-0003.md)) — `repo:ProofMesh`, `repo:ProofMesh-Verifier`, `repo:ProofMesh-Edge-Verifier`, `repo:proofmesh-orchestrator`, `mod:host-control-plane`, `mod:verifier-worker`, `mod:ci-release`
+- **[#2 [Roadmap] 2027 Q1 主站生态演进总纲（Baseline v4.7.0）：控制面、大树工作台、725 研究台与跨仓治理](https://github.com/orgs/ProofMesh-org/discussions/2)** ([本地归档](./roadmap/ROADMAP-0002.md)) — `repo:ProofMesh`, `repo:proofmesh-web`, `repo:proofmesh-dashboard`, `repo:proofmesh-client`, `repo:proofmesh-daemon`, `repo:pm-verify`, `repo:ProofMesh-Adapter-Goldbach`, `repo:ProofMesh-Bench`, `mod:host-control-plane`, `mod:schema-pg16`, `mod:mcp-lease`, `mod:workbench-v4`, `mod:frontend-ui`, `mod:ci-release`
 
 ## ⚖️ 现行有效架构决策（Active Decisions）
 
@@ -27,25 +27,25 @@
 
 ## 📖 主索引帖全文镜像（#1 📌 ProofMesh 全局上下文索引：开发规划、有效架构决策与活跃提案）
 
-> 原帖地址：https://github.com/orgs/ProofMesh-org/discussions/1 （最后更新：`2026-12-29T15:41:44Z`）
+> 原帖地址：https://github.com/orgs/ProofMesh-org/discussions/1 （最后更新：`2026-12-29T17:23:15Z`）
 
-> **本帖为 ProofMesh 组织级全局上下文索引（持续更新）**，旨在帮助人类开发者与 AI 编程助手快速掌握当前开发规划、现行刚性架构决策以及进行中的重大跨仓事项。
+> **本帖为 ProofMesh 组织级全局上下文索引（持续更新，当前生产基线：`ProofMesh v4.7.0` / `proofmesh-client v4.2.2` / `participant-v3.5.4`）**，旨在帮助人类开发者与 AI 编程助手快速掌握当前开发规划、现行刚性架构决策以及进行中的重大跨仓事项。
 > - 🤖 **本地 / AI 镜像文件**：本帖与 `Decisions`、`Roadmap` 分类内容会自动同步至 [`ProofMesh-org/.github/context/INDEX.md`](https://github.com/ProofMesh-org/.github/blob/main/context/INDEX.md)。
 
 ---
 
-## 一、当前开发规划与优先级主线（Roadmap）
+## 一、当前开发规划与优先级主线（Roadmap · Baseline v4.7.0）
 
 > 详细周期规划与模块 Owner 责任基线已按双轨发布于 **[Roadmap（开发规划）](https://github.com/orgs/ProofMesh-org/discussions/categories/roadmap)** 分类（并自动镜像至 `context/roadmap/`）：
-> - 🗺️ **[#2 [Roadmap] 2027 Q1 主站生态演进总纲（Baseline v4.6.1）：控制面、大树工作台、725 研究台与跨仓治理](https://github.com/orgs/ProofMesh-org/discussions/2)**
-> - 🛡️ **[#3 [Roadmap] 2027 Q1 验证执行面专项路线图：Verifier 加固、PMEV 试点切流（M7）与 StrongBSD 攻坚](https://github.com/orgs/ProofMesh-org/discussions/3)**
+> - 🗺️ **[#2 [Roadmap] 2027 Q1 主站生态演进总纲（Baseline v4.7.0）：控制面、大树工作台、725 研究台与跨仓治理](https://github.com/orgs/ProofMesh-org/discussions/2)**
+> - 🛡️ **[#3 [Roadmap] 2027 Q1 验证执行面专项路线图（Baseline v4.7.0）：Verifier 加固、PMEV 试点切流（M7）与 StrongBSD 攻坚](https://github.com/orgs/ProofMesh-org/discussions/3)**
 
-| 优先级 / 领域 | 核心方向 | 涉及仓库与模块 | 负责人 (Owner) | 当前重点事项参考 |
+| 优先级 / 领域 | 核心方向（`v4.7.0` 已投产核销 `#1373/#1351/#1353/#788` 后的下一波重点） | 涉及仓库与模块 | 负责人 (Owner) | 当前重点事项参考 |
 | :--- | :--- | :--- | :--- | :--- |
-| **P0 · 验证健全性与安全边界** | 确保 Lean 4 合并审计、增量 `.olean` 缓存、cgroup 资源隔离与回执签名零绕过；推进 PMEV 二阶段试点与连续 72h M7 影子对账 | `ProofMesh` · `ProofMesh-Verifier` · `ProofMesh-Edge-Verifier` · `proofmesh-orchestrator` (`mod:verifier-worker`) | @yanshiqwq | 传递依赖闭包校验与并发缓存淘汰加固（`ProofMesh#1373`/`#1387`）、多档位验证池共享容量统计对齐（`ProofMesh#1383`、`PMEV#30`）、StrongBSD T1 9 模块验收 |
-| **P1 · 研究台接入与外部验证独立** | 稳定 `/api/v4/projects` 与 `Lab Runner Contract v1`，推进 725 独立大黑板 10–50 人公测与主控状态机升级 | `ProofMesh` · `ProofMesh-Bench-725` · `ProofMesh-KB-725-1227` · `ProofMesh-Adapter-Goldbach` (`mod:workbench-v4`) | 725: @ClaydenPyridine<br/>主站: @Hengbote @IssacL04 @zhu-chen @Crescent12138 | 正式证明受理后提前归还个人租约名额（`ProofMesh#1353`）、两阶段抢占（`#1004`）、冻结命题反证核验（`#1289`）、725 二测（`Bench-725#126`） |
-| **P1 · 前端工作台与大规模证明树体验** | 超大节点（8,000+ 节点）证明树服务端分页/按需展开、按需加载证明正文、动态租约配额与模型目录在线管理 | `ProofMesh` · `proofmesh-web` (`mod:frontend-ui`, `mod:mcp-lease`) | 前端: @YiMing-N8S @COH2357<br/>主站: @Hengbote @IssacL04 @zhu-chen @Crescent12138 | 证明树服务端分页（`ProofMesh#1351`、`Web#280`）、按需加载证明（`#788`/`Web#300`）、动态活跃租约配额（`#1352`）、模型目录入库（`#1151`） |
-| **P2 · 全局公告治理、管理端服务与跨仓契约** | 全局可读与重要公告发布、独立管理端服务演进、自动对齐跨仓版本 pin、建立验证作业冷热保留边界（`proofmesh-client` 全员共享修改权限） | `.github` · `proofmesh-dashboard` · `proofmesh-docs` · `ProofMesh` · `proofmesh-client` · `pm-verify` (`mod:ci-release`, `mod:schema-pg16`) | 公告/管理端: @XiaoFeng7418<br/>主站/CI: @Hengbote @IssacL04 @zhu-chen @Crescent12138 | 发布候选自动对齐（`ProofMesh#1161`）、验证作业冷热保留（`#1229`）、过渡期配置退役（`#1194`）、运维管理端多人审计 |
+| **P0 · 验证健全性、公平调度与切流护栏** | 多文件 `Contract.lean` 守卫与重规划故障闭环、多档验证池共享容量聚合、Slurm FairShare 公平调度投产、PMEV 二阶段试点与连续 72h M7 影子对账 | `ProofMesh` · `ProofMesh-Verifier` · `ProofMesh-Edge-Verifier` · `proofmesh-orchestrator` (`mod:verifier-worker`) | @yanshiqwq | 重规划 `WORKER_ENV_FAULT` 闭环（`ProofMesh#1394`/`PR#1398`）、多文件守卫（`PR#1395`）、多档容量主站聚合（`#1383`、`Web#292`）、FairShare 调度（`Verifier#116`、`PMEV#50`）、StrongBSD T1 9 模块验收 |
+| **P1 · 研究台规模化公测与控制面状态机** | 稳定 `/api/v4/projects` 与 `Lab Runner Contract v1`，推进 725 独立大黑板 10–50 人二测；在 `#1353`/`#1378` 上线基础上落地动态积分配额与冻结命题反证 | `ProofMesh` · `ProofMesh-Bench-725` · `ProofMesh-KB-725-1227` · `ProofMesh-Adapter-Goldbach` (`mod:workbench-v4`) | 725: @ClaydenPyridine<br/>主站: @Hengbote @IssacL04 @zhu-chen @Crescent12138 | 动态积分租约配额（`ProofMesh#1352`）、冻结命题 Lean 反证核验（`#1289`）、725 大黑板二测（`Bench-725#126`、`KB-725-1227`）、蓝绿 <5s 恢复（`#890`） |
+| **P1 · 前端工作台与在线运营体验** | 在 8,000+ 节点大树分页（`#1351`）与按需证明（`#788`）投产基础上，落地模型目录入库在线热维护、验证池三态容量、管理端与 `429 Retry-After` 交互收敛 | `ProofMesh` · `proofmesh-web` (`mod:frontend-ui`, `mod:mcp-lease`) | 前端: @YiMing-N8S @COH2357<br/>主站: @Hengbote @IssacL04 @zhu-chen @Crescent12138 | 模型目录入库在线管理（`ProofMesh#1151`、`Web#283`）、剩余热读瘦身（`#789`、`#1240`）、交互与后台列表优化（`Web#291` `PR#305/#306`）、统一接入引导（`#1143`/`Web#293`） |
+| **P2 · 全局公告治理、管理端服务与跨仓契约** | 全局可读与重要公告发布、独立管理端服务演进、打通 `sync-daemon-pins` 自动对齐跨仓版本 pin、建立验证作业 PG16 冷热保留边界（`proofmesh-client` 全员共享修改权限） | `.github` · `proofmesh-dashboard` · `proofmesh-docs` · `ProofMesh` · `proofmesh-client` · `proofmesh-daemon` · `pm-verify` (`mod:ci-release`, `mod:schema-pg16`) | 公告/管理端: @XiaoFeng7418<br/>主站/CI: @Hengbote @IssacL04 @zhu-chen @Crescent12138 | 发布候选与 Daemon 自动对齐（`ProofMesh#1161`）、`pm-verify` 门禁（`#1313`）、验证作业冷热保留（`#1229`）、过渡期配置退役（`#1194`）、管理端主机与计费探针 |
 
 ---
 
@@ -67,7 +67,7 @@
 6. **前端纯静态与客户端薄代理边界**
    - `proofmesh-web` / `proofmesh-dashboard` 构建为纯静态产物（无 BFF/SSR，不持有会话真相）；`proofmesh-client` 仅负责 CLI、MCP stdio 代理与容器编排，不自行实现业务状态机或绕过 `/mcp`。
 7. **分支与发布门禁**
-   - 日常开发与 PR 统一指向 `dev` 分支，`main` 仅接收里程碑验收合并；参与者基础镜像唯一发布通道为 `participant-v3.yml`（旧 `:participant-v1` 别名已按 `DEC-29` 退役）。
+   - 日常开发与 PR 统一指向 `dev` 分支，`main` 仅接收里程碑验收合并（并在发版后以 `--merge` 回流 `dev` 保持祖先链）；参与者基础镜像唯一发布通道为 `participant-v3.yml`（当前稳定浮动别名 `:participant-v3` 指向 `participant-v3.5.4`）。
 
 ---
 
