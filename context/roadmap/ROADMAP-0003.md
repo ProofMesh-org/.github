@@ -5,9 +5,11 @@
 - **标签**: `repo:ProofMesh`, `repo:ProofMesh-Verifier`, `repo:ProofMesh-Edge-Verifier`, `repo:proofmesh-orchestrator`, `mod:host-control-plane`, `mod:verifier-worker`, `mod:ci-release`
 - **作者**: @Crescent12138
 - **创建时间**: 2026-12-29T15:39:51Z
-- **最后更新**: 2026-12-29T15:39:51Z
+- **最后更新**: 2026-12-29T15:41:02Z
 
 ---
+
+> 📌 **路线图双帖导览**：本帖为 **验证执行面演进专项**；主站控制面、前端大树工作台、客户端、725 研究台与全组织权限治理总纲详见 **[#2 [Roadmap] 2027 Q1 主站生态演进总纲（Baseline v4.6.1）：控制面、大树工作台、725 研究台与跨仓治理](https://github.com/orgs/ProofMesh-org/discussions/2)**。
 
 ### 规划周期 / 里程碑名称
 
