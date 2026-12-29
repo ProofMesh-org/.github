@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 💡 设计提案 (Proposals — ProofMesh 组织统一讨论区)
+    url: https://github.com/orgs/ProofMesh-org/discussions/new?category=proposals
+    about: 新功能、架构调整、技术选型等，请先在组织讨论区发起提案讨论可行性与实现方案
+  - name: 🔗 跨仓协调 (Coordination — ProofMesh 组织统一讨论区)
+    url: https://github.com/orgs/ProofMesh-org/discussions/new?category=coordination
+    about: 跨仓接口契约、依赖关系、兼容性要求、迁移及部署顺序协调
+  - name: 🙏 开发答疑 (Q&A — ProofMesh 组织统一讨论区)
+    url: https://github.com/orgs/ProofMesh-org/discussions/new?category=q-a
+    about: 对现有设计、历史实现及开发流程的疑问（支持标记最佳回答）
+  - name: 📌 全局上下文索引 (Roadmap · 架构决策 · 活跃提案)
+    url: https://github.com/orgs/ProofMesh-org/discussions
+    about: 查看 ProofMesh 当前开发规划、有效架构决策记录及进行中的重大提案

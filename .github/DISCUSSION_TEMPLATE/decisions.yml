@@ -1,0 +1,50 @@
+title: "[Decision] "
+labels:
+  - "status:已采纳"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **架构与设计决策记录（ADR）**：用于沉淀已达成共识的设计、决策依据及被否决方案的原因。
+        若本决策后续被新方案替代，请将标签改为 `status:已废弃` 并在顶部注明替代它的新 Decision 链接，**切勿直接删除历史决策**。
+
+  - type: input
+    id: scope_and_links
+    attributes:
+      label: 生效范围与来源提案
+      description: 注明约束的仓库/模块，以及前置讨论的 Proposal 链接（如有）
+      placeholder: "生效仓库：ProofMesh, ProofMesh-Verifier | 来源提案：#xx"
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: 决策背景与约束条件
+      description: 当时面临的技术/业务问题、不可妥协的刚性约束（如健全性、分层隔离、单库真相源等）。
+    validations:
+      required: true
+
+  - type: textarea
+    id: decision
+    attributes:
+      label: 最终决策内容（刚性边界与规范）
+      description: 清晰、无歧义地给出定稿结论：做什么、明确不做什么、职责归属与契约不变量。
+    validations:
+      required: true
+
+  - type: textarea
+    id: rationale_and_rejected
+    attributes:
+      label: 决策依据与被否决方案记录
+      description: 为什么选定该方案？哪些备选方案被否决、各自因何原因被排除？（防止后续重复踩坑或反复翻案）
+    validations:
+      required: true
+
+  - type: textarea
+    id: implementation_refs
+    attributes:
+      label: 关联实施 Issue / PR 与验证门禁
+      description: 列出各仓库落地 Issue、PR、CI 门禁脚本（如 check-rust-layers / pm-verify）链接。
+    validations:
+      required: false

@@ -1,0 +1,45 @@
+title: "[Coordination] "
+labels:
+  - "status:讨论中"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **跨仓协调单**：用于对齐跨多个仓库的接口契约、版本 pin 锁定、兼容性窗口、数据库迁移与发版部署顺序。
+
+  - type: input
+    id: involved_repos
+    attributes:
+      label: 涉及仓库清单与负责人
+      placeholder: "例如：ProofMesh <-> ProofMesh-Verifier <-> proofmesh-client <-> proofmesh-web"
+    validations:
+      required: true
+
+  - type: textarea
+    id: contract_changes
+    attributes:
+      label: 跨仓接口契约与依赖变更明细
+      description: 说明 HTTP/MCP 字段、Runner/Verifier 线协议、镜像 tag/digest 或 workbenches-v1.json 等契约变化。
+    validations:
+      required: true
+
+  - type: textarea
+    id: compatibility_and_order
+    attributes:
+      label: 兼容性要求、迁移与部署顺序
+      description: 明确先发哪个仓、兼容过渡期多长、删列/退役旧接口的前置验收条件及回滚预案。
+    validations:
+      required: true
+
+  - type: textarea
+    id: tracking_checklist
+    attributes:
+      label: 各仓跟踪 Checklist（Issue / PR / Release）
+      description: 按合入与上线先后顺序列出各仓任务清单。
+      value: |
+        - [ ] `ProofMesh`: #
+        - [ ] `ProofMesh-Verifier`: #
+        - [ ] `proofmesh-client`: #
+        - [ ] `proofmesh-web`: #
+    validations:
+      required: true

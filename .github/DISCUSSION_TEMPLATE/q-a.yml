@@ -1,0 +1,17 @@
+title: "[Q&A] "
+body:
+  - type: input
+    id: related_scope
+    attributes:
+      label: 涉及仓库 / 模块 / 文档链接
+      placeholder: "例如：ProofMesh (pm-service 租约续期) / ProofMesh-Verifier"
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: 具体疑问与已查阅的上下文
+      description: 描述你对现有设计、历史实现或开发流程的疑问，并附上相关代码路径、Issue 或文档位置。解答确认后请点击 Mark as answer 标记最佳回答。
+    validations:
+      required: true

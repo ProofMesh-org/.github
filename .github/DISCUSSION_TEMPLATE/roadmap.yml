@@ -1,0 +1,25 @@
+title: "[Roadmap] "
+body:
+  - type: input
+    id: horizon
+    attributes:
+      label: 规划周期 / 里程碑名称
+      placeholder: "例如：2027 Q1 核心控制面、验证生态与研究台演进规划"
+    validations:
+      required: true
+
+  - type: textarea
+    id: goals
+    attributes:
+      label: 核心目标与优先级排序（P0 / P1 / P2）
+      description: 明确本阶段北极星目标、各优先级主线与明确不纳入本周期的事项（Non-goals）。
+    validations:
+      required: true
+
+  - type: textarea
+    id: module_breakdown
+    attributes:
+      label: 各模块开发方向、负责人与关联提案/中控单
+      description: 按仓库/模块列出关键交付物、Owner 及对应 Proposal / Decision / Issue 链接。
+    validations:
+      required: true

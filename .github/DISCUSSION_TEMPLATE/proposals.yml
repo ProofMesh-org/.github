@@ -1,0 +1,60 @@
+title: "[Proposal] "
+labels:
+  - "status:讨论中"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎发起 **ProofMesh 设计提案**！发帖后维护者会补充 `repo:*` 与 `mod:*` 标签。
+        达成共识后，请发起人或维护者编辑原帖回填顶部的 **「最终结论」** 区块，并将状态标签更新为 `status:已采纳` / `status:已否决` / `status:已搁置`，视情况在 **Decisions** 建立正式决策记录及拆解各仓 Issue。
+
+  - type: textarea
+    id: conclusion
+    attributes:
+      label: 📌 最终结论（定稿后回填更新）
+      description: 初始发帖请保留默认占位；达成共识后在此汇总最终结论、关联的 Decision 链接及拆解后的各仓 Issue / PR 链接。
+      value: |
+        > **当前状态**：`讨论中`
+        > **关联决策记录**：待定稿后填写（或注明无需单独立项）
+        > **拆解实施 Issue**：待定稿后填写
+
+  - type: input
+    id: affected_scope
+    attributes:
+      label: 涉及仓库与模块
+      description: 列出本次提案波及的仓库及核心模块（便于打 repo:* 与 mod:* 标签）
+      placeholder: "例如：ProofMesh (pm-service / schema-pg16), ProofMesh-Verifier, proofmesh-web"
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: 背景与核心问题
+      description: 说明现状痛点、触发原因（可关联相关 Issue / 线上现象）以及为什么现在需要解决。
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_design
+    attributes:
+      label: 提议方案与实现要点
+      description: 阐述核心设计、数据模型/Schema 变更、HTTP/MCP 或跨仓接口契约调整。
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 备选方案与取舍对比
+      description: 列出考虑过的其他方案及其优缺点，说明为何倾向当前提议方案。
+    validations:
+      required: true
+
+  - type: textarea
+    id: compatibility_and_rollout
+    attributes:
+      label: 兼容性、安全边界与迁移计划
+      description: 说明对现有客户端/Worker/研究台契约的影响、回滚路径及分步上线顺序。
+    validations:
+      required: false
