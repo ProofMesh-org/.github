@@ -4,7 +4,7 @@
 
 ## 📌 全局置顶帖（Pinned Discussions）
 
-- **[#1 📌 ProofMesh 全局上下文索引：开发规划、有效架构决策与活跃提案](https://github.com/ProofMesh-org/.github/discussions/1)** — 分类: `Announcements` · 更新于 `2026-12-29T06:43:14Z`
+- **[#1 📌 ProofMesh 全局上下文索引：开发规划、有效架构决策与活跃提案](https://github.com/orgs/ProofMesh-org/discussions/1)** — 分类: `Announcements` · 更新于 `2026-12-29T06:43:14Z`
 
 ## 🗺️ 开发规划（Roadmap）
 
@@ -26,7 +26,7 @@
 
 ## 📖 主索引帖全文镜像（#1 📌 ProofMesh 全局上下文索引：开发规划、有效架构决策与活跃提案）
 
-> 原帖地址：https://github.com/ProofMesh-org/.github/discussions/1 （最后更新：`2026-12-29T06:43:14Z`）
+> 原帖地址：https://github.com/orgs/ProofMesh-org/discussions/1 （最后更新：`2026-12-29T06:43:14Z`）
 
 > **本帖为 ProofMesh 组织级全局上下文索引（持续更新）**，旨在帮助人类开发者与 AI 编程助手快速掌握当前开发规划、现行刚性架构决策以及进行中的重大跨仓事项。
 > - 🤖 **本地 / AI 镜像文件**：本帖与 `Decisions`、`Roadmap` 分类内容会自动同步至 [`ProofMesh-org/.github/context/INDEX.md`](https://github.com/ProofMesh-org/.github/blob/main/context/INDEX.md)。
