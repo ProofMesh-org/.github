@@ -17,7 +17,7 @@
 
 ## 💡 进行中的设计提案（Active Proposals）
 
-- *(当前无讨论中的提案)*
+- **[#5 [Proposal] ProofMesh 内部在研节点对主站不可见与防重复算力可见性策略](https://github.com/orgs/ProofMesh-org/discussions/5)** — `status:讨论中`, `repo:ProofMesh`, `repo:ProofMesh-Adapter-Goldbach`, `mod:workbench-v4`
 
 ## 🔗 跨仓协调（Cross-Repo Coordination）
 
