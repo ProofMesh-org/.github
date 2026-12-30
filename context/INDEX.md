@@ -19,6 +19,10 @@
 
 - **[#5 [Proposal] ProofMesh 内部在研节点对主站不可见与防重复算力可见性策略](https://github.com/orgs/ProofMesh-org/discussions/5)** — `status:讨论中`, `repo:ProofMesh`, `repo:ProofMesh-Adapter-Goldbach`, `mod:workbench-v4`
 
+### 已采纳提案（Accepted Proposals）
+
+- **[#6 [Proposal] 特定角色 .olean 缓存受控开放下载与部分 .olean 落盘 GitHub 标准操作流](https://github.com/orgs/ProofMesh-org/discussions/6)** — `status:已采纳`, `repo:ProofMesh`, `repo:ProofMesh-Edge-Verifier`, `repo:proofmesh-client`, `mod:host-control-plane`, `mod:schema-pg16`, `mod:verifier-worker`, `mod:mcp-lease`, `mod:ci-release`
+
 ## 🔗 跨仓协调（Cross-Repo Coordination）
 
 - *(当前无活跃跨仓协调帖)*
