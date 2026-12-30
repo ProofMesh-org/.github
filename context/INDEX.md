@@ -21,6 +21,7 @@
 
 ### 已采纳提案（Accepted Proposals）
 
+- **[#7 [Proposal] Planner 自助开通（先通后审）、用户级发题限额、客诉反馈通道与 CLI/MCP AI 引导](https://github.com/orgs/ProofMesh-org/discussions/7)** — `status:已采纳`
 - **[#6 [Proposal] 特定角色 .olean 缓存受控开放下载与部分 .olean 落盘 GitHub 标准操作流](https://github.com/orgs/ProofMesh-org/discussions/6)** — `status:已采纳`, `repo:ProofMesh`, `repo:ProofMesh-Edge-Verifier`, `repo:proofmesh-client`, `mod:host-control-plane`, `mod:schema-pg16`, `mod:verifier-worker`, `mod:mcp-lease`, `mod:ci-release`
 
 ## 🔗 跨仓协调（Cross-Repo Coordination）
