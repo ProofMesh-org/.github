@@ -102,6 +102,15 @@ def write_item_markdown(directory: pathlib.Path, prefix: str, nodes: list[dict])
             existing.unlink()
 
 
+def lampas_names(text: str) -> str:
+    """Use current project names in the index, preserving issue links and stored IDs."""
+    for old, new in (("Bench-725", "Bench-LAMPAS"), ("KB-725-1227", "KB-LAMPAS")):
+        text = text.replace(old, new)
+    for label in ("研究台", "学科研究台", "独立大黑板", "大黑板", "/ PMEV"):
+        text = text.replace("725 " + label, "LAMPAS " + label)
+    return text.replace("| 725: @", "| LAMPAS: @")
+
+
 def main() -> int:
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if not token:
@@ -121,6 +130,12 @@ def main() -> int:
         if n.get("discussion")
     ]
     discussions = (repo_data.get("discussions") or {}).get("nodes", [])
+
+    # The pinned index and the Q1 roadmap predate the repository rename.
+    for post in pinned + discussions:
+        if post["number"] in (1, 2):
+            for field in ("title", "body"):
+                post[field] = lampas_names(post[field])
 
     roadmaps = [d for d in discussions if d["category"]["slug"] == "roadmap"]
     decisions = [d for d in discussions if d["category"]["slug"] == "decisions"]

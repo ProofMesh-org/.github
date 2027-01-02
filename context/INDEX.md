@@ -9,7 +9,7 @@
 ## 🗺️ 开发规划（Roadmap）
 
 - **[#3 [Roadmap] 2027 Q1 验证执行面专项路线图（Baseline v4.7.0）：PMEV 线上灰度公测替旧与 StrongBSD 攻坚](https://github.com/orgs/ProofMesh-org/discussions/3)** ([本地归档](./roadmap/ROADMAP-0003.md)) — `repo:ProofMesh`, `repo:ProofMesh-Verifier`, `repo:ProofMesh-Edge-Verifier`, `repo:proofmesh-orchestrator`, `mod:host-control-plane`, `mod:verifier-worker`, `mod:ci-release`
-- **[#2 [Roadmap] 2027 Q1 主站生态演进总纲（Baseline v4.7.0）：控制面、积分微服务化、大树工作台与 725 研究台](https://github.com/orgs/ProofMesh-org/discussions/2)** ([本地归档](./roadmap/ROADMAP-0002.md)) — `repo:ProofMesh`, `repo:proofmesh-web`, `repo:proofmesh-dashboard`, `repo:proofmesh-client`, `repo:proofmesh-daemon`, `repo:pm-verify`, `repo:ProofMesh-Adapter-Goldbach`, `repo:ProofMesh-Bench`, `mod:host-control-plane`, `mod:schema-pg16`, `mod:mcp-lease`, `mod:workbench-v4`, `mod:frontend-ui`, `mod:ci-release`
+- **[#2 [Roadmap] 2027 Q1 主站生态演进总纲（Baseline v4.7.0）：控制面、积分微服务化、大树工作台与 LAMPAS 研究台](https://github.com/orgs/ProofMesh-org/discussions/2)** ([本地归档](./roadmap/ROADMAP-0002.md)) — `repo:ProofMesh`, `repo:proofmesh-web`, `repo:proofmesh-dashboard`, `repo:proofmesh-client`, `repo:proofmesh-daemon`, `repo:pm-verify`, `repo:ProofMesh-Adapter-Goldbach`, `repo:ProofMesh-Bench`, `mod:host-control-plane`, `mod:schema-pg16`, `mod:mcp-lease`, `mod:workbench-v4`, `mod:frontend-ui`, `mod:ci-release`
 
 ## ⚖️ 现行有效架构决策（Active Decisions）
 
@@ -42,14 +42,14 @@
 ## 一、当前开发规划与优先级主线（Roadmap · Baseline v4.7.0）
 
 > 详细周期规划与模块 Owner 责任基线已按双轨发布于 **[Roadmap（开发规划）](https://github.com/orgs/ProofMesh-org/discussions/categories/roadmap)** 分类（并自动镜像至 `context/roadmap/`）：
-> - 🗺️ **[#2 [Roadmap] 2027 Q1 主站生态演进总纲（Baseline v4.7.0）：控制面、积分微服务化、大树工作台与 725 研究台](https://github.com/orgs/ProofMesh-org/discussions/2)**
+> - 🗺️ **[#2 [Roadmap] 2027 Q1 主站生态演进总纲（Baseline v4.7.0）：控制面、积分微服务化、大树工作台与 LAMPAS 研究台](https://github.com/orgs/ProofMesh-org/discussions/2)**
 > - 🛡️ **[#3 [Roadmap] 2027 Q1 验证执行面专项路线图（Baseline v4.7.0）：PMEV 线上灰度公测替旧与 StrongBSD 攻坚](https://github.com/orgs/ProofMesh-org/discussions/3)**
 
 | 优先级 / 领域 | 核心方向（基于 `v4.7.0` 新起点的四大主线） | 涉及仓库与模块 | 负责人 (Owner) | 当前重点事项参考 |
 | :--- | :--- | :--- | :--- | :--- |
 | **P0/P1 · PMEV 线上灰度公测与替旧下线** | 务实推进**首批成员线上灰度实机试用 → 开放公测稳定运行后直接全量切流并下线老 `ProofMesh-Verifier` 方案**，同步推进多文件守卫与 StrongBSD T1/T2 实战 | `ProofMesh-Edge-Verifier` · `pmev-packs-pilot` · `proofmesh-orchestrator` · `ProofMesh` (`mod:verifier-worker`) | @yanshiqwq<br/>*(主站切换协同主站组；公测公告 @XiaoFeng7418)* | 线上灰度试用与一键公测包、验证池容量聚合展示（`ProofMesh#1383`、`Web#292`）、重规划故障闭环（`#1394`）、StrongBSD T1 9 模块验收、老 Verifier 替旧下线 |
 | **P1 · 积分工具拆解微服务化与状态机升级** | 将计分与榜单从 `pm-host` 剥离为**独立积分微服务**（**不绑定 Rust 语言栈 + PostgreSQL 账本 + 接入可观测管线 + 走 Staging 预发准入**），统一多源结算并喂给动态租约配额 | **独立积分微服务（拆解）** · `ProofMesh` · `proofmesh-observability` (`mod:host-control-plane`, `mod:mcp-lease`) | 主站组领衔: @Hengbote @IssacL04 @zhu-chen @Crescent12138<br/>*(协同 @XiaoFeng7418)* | PostgreSQL 积分账本与 Staging 预发对账、跨站/研究台/公测算力统一计分（`#507`）、`/api/leaderboard` 切流减负（`#789`、`#1240`）、动态租约配额（`#1352`）、冻结命题反证（`#1289`） |
-| **P1 · 研究台公测与前端运营体验** | 推进 725 独立大黑板公测；在 8,000+ 节点大树分页（`#1351`）投产基础上，前端打通 PMEV 验证池视图、独立积分来源明细与模型目录在线管理 | `ProofMesh-Bench-725` · `ProofMesh-KB-725-1227` · `proofmesh-web` (`mod:workbench-v4`, `mod:frontend-ui`) | 725: @ClaydenPyridine<br/>前端: @YiMing-N8S @COH2357 | 725 大黑板二测（`Bench-725#126`、`KB-725-1227`）、模型目录入库在线热维护（`#1151`、`Web#283`）、交互体验收敛（`Web#291` `PR#305/#306`）、统一接入引导（`#1143`/`Web#293`） |
+| **P1 · 研究台公测与前端运营体验** | 推进 LAMPAS 独立大黑板公测；在 8,000+ 节点大树分页（`#1351`）投产基础上，前端打通 PMEV 验证池视图、独立积分来源明细与模型目录在线管理 | `ProofMesh-Bench-LAMPAS` · `ProofMesh-KB-LAMPAS` · `proofmesh-web` (`mod:workbench-v4`, `mod:frontend-ui`) | LAMPAS: @ClaydenPyridine<br/>前端: @YiMing-N8S @COH2357 | LAMPAS 大黑板二测（`Bench-LAMPAS#126`、`KB-LAMPAS`）、模型目录入库在线热维护（`#1151`、`Web#283`）、交互体验收敛（`Web#291` `PR#305/#306`）、统一接入引导（`#1143`/`Web#293`） |
 | **P2 · 全局公告治理、管理端服务与跨仓契约** | 全局可读与重要公告/公测公告发布、独立管理端服务演进、打通 `sync-daemon-pins` 自动对齐跨仓版本 pin、建立验证作业 PG16 冷热保留边界（`proofmesh-client` 全员共享修改权限） | `.github` · `proofmesh-dashboard` · `proofmesh-docs` · `ProofMesh` · `proofmesh-client` · `proofmesh-daemon` · `pm-verify` (`mod:ci-release`, `mod:schema-pg16`) | 公告/管理端: @XiaoFeng7418<br/>主站/CI: @Hengbote @IssacL04 @zhu-chen @Crescent12138 | 发布候选与 Daemon 自动对齐（`ProofMesh#1161`）、`pm-verify` 门禁（`#1313`）、验证作业冷热保留（`#1229`）、过渡期配置退役（`#1194`）、管理端主机与积分审计探针 |
 
 ---
